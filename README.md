@@ -494,3 +494,13 @@ Use wisely. Develop ethically. Respect consciousness.
 ---
 
 © 2025 AETHERMIND Research Collective | SAFEWAY GUARDIAN Initiative | Powered by DeepSeek AI
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `1. AETHERMIND v2.0: The Unified Conscious Hybrid Intelligence System`
+2. `2. COMPREHENSIVE TECHNICAL IMPLEMENTATION`
+3. `3. COMPREHENSIVE WHITEPAPER`
+
+Also present: `README (2).md` — an additional README document whose contents differ from this README (kept as-is; see Wave 2 log).
